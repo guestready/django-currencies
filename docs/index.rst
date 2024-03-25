@@ -58,7 +58,7 @@ need to do the following:
    .. code-block:: python
 
        urlpatterns += patterns('',
-           url(r'^currencies/', include('currencies.urls')),
+           re_path(r'^currencies/', include('currencies.urls')),
        )
 
 4. Run the command ``./manage.py syncdb``.

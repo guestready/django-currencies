@@ -62,7 +62,7 @@ Installation
    .. code-block:: python
 
        urlpatterns += patterns('',
-           url(r'^currencies/', include('currencies.urls')),
+           re_path(r'^currencies/', include('currencies.urls')),
        )
 
 Then run ``./manage.py migrate`` to create the required database tables
